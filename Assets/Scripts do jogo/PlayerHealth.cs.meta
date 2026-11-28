@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: d836cde6e9eb16a48b2ed8dad174c04c
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - faceImage: {instanceID: 0}
+  - healthyFace: {fileID: 21300000, guid: 014cc0527c0721f48990340dc6d4a1ba, type: 3}
+  - hurtFace: {fileID: 21300000, guid: 633fca36d7ebfc04f8e7fffc730f18cd, type: 3}
+  - criticalFace: {fileID: 21300000, guid: 5115306968178c549a708e80f4f7d95a, type: 3}
+  - deadFace: {fileID: 21300000, guid: 0b8c08ea4039f8042957d9012d7621ec, type: 3}
+  - gameOverPanel: {instanceID: 0}
+  - firstPersonController: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

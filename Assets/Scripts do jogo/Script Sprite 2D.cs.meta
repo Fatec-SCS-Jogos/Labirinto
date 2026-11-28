@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 22cae97458882ac4281c6426e7d1f8dd
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - front: {fileID: 21300000, guid: e0bf410adbbf15148b345aeacc29cca5, type: 3}
+  - side: {fileID: 21300000, guid: 7f9842838e5d10b4d8b294baf17d7b8e, type: 3}
+  - back: {fileID: 21300000, guid: 6d3538a420ef17e47898514327126f19, type: 3}
+  - cam: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
